@@ -1,4 +1,4 @@
-# Action Plan
+## Action Plan
 
 In this chapter we discuss how we plan to develop this part of the application. Because the requirements for this project are not final, changes to our _Action Plan_ could be made in the future.
 
