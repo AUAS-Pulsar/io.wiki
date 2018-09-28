@@ -1,5 +1,3 @@
-## Requirements
-
 The requirements consists of two different categories. There are both functional and non-functional requirements.
 
 ### Non-Functional
